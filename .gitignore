@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+.idea/
+*.docx
+results*.csv
+training_results.csv
+confusion_matrix.png
+classifier.tflite
